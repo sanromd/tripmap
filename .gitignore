@@ -1,0 +1,13 @@
+build/
+*.npy
+*.pbf
+node_modules/
+__pycache__/
+*.edits.json
+
+# China trip fixture: private or large files (checksums are in tests/china-trip-2026/reference/)
+tests/china-trip-2026/inputs/tracks/*.kml
+tests/china-trip-2026/reference/outputs/
+tests/china-trip-2026/reference/paintings/
+tests/china-trip-2026/build/
+examples/*/build/
